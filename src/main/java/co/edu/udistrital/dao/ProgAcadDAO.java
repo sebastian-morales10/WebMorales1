@@ -1,0 +1,23 @@
+package co.edu.udistrital.dao;
+
+import java.util.ArrayList;
+
+import co.edu.udistrital.model.ProgAcad;
+
+public class ProgAcadDAO {
+
+	public static ArrayList<ProgAcad> lista_P = new ArrayList<ProgAcad>();
+
+	public static void cargaDatos() {
+		if(lista_P.isEmpty()) {  //evita duplicar datos 
+			System.out.println("Lista vacia");
+			lista_P.add( new ProgAcad(10, "Ingeniería de Sistemas"));
+			lista_P.add( new ProgAcad(20, "Ingeniería de Industrial"));
+			lista_P.add( new ProgAcad(30, "Ingeniería de Telemática"));
+			lista_P.add( new ProgAcad(40, "Ingeniería de Electronica"));
+			lista_P.add( new ProgAcad(50, "Derecho"));
+		//se agregan espacios academicos 
+		}
+		
+	}
+}
